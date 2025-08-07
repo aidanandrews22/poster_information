@@ -1,5 +1,4 @@
 models/test
 models/cartpole
-inference_run/
 __pycache__/
 
